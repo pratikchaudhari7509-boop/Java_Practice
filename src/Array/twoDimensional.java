@@ -19,6 +19,7 @@ public class twoDimensional {
         ar[2][1]=60;
 
         System.out.println(ar[0][0]);
+        System.out.println("updated");
 
 
     }
